@@ -1,26 +1,81 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-tertiary: #ffb95f;
+  --color-surface-bright: #31394d;
+  --color-primary: #aec6ff;
+  --color-outline-variant: #414755;
+  --color-on-tertiary-fixed: #2a1700;
+  --color-surface-container-high: #222a3d;
+  --color-secondary-container: #39485a;
+  --color-surface-container: #171f33;
+  --color-on-surface-variant: #c1c6d7;
+  --color-on-error: #690005;
+  --color-tertiary-fixed: #ffddb8;
+  --color-on-tertiary: #472a00;
+  --color-secondary-fixed: #d4e4fa;
+  --color-inverse-primary: #005ac4;
+  --color-tertiary-fixed-dim: #ffb95f;
+  --color-secondary-fixed-dim: #b9c8de;
+  --color-surface-container-lowest: #060e20;
+  --color-on-error-container: #ffdad6;
+  --color-on-secondary-container: #a7b6cc;
+  --color-primary-fixed: #d8e2ff;
+  --color-on-secondary: #233143;
+  --color-surface-container-highest: #2d3449;
+  --color-primary-fixed-dim: #aec6ff;
+  --color-on-secondary-fixed: #0d1c2d;
+  --color-on-primary-container: #00275e;
+  --color-error-container: #93000a;
+  --color-inverse-surface: #dae2fd;
+  --color-surface-tint: #aec6ff;
+  --color-inverse-on-surface: #283044;
+  --color-on-primary-fixed: #001a42;
+  --color-on-primary: #002e6a;
+  --color-error: #ffb4ab;
+  --color-background: #0b1326;
+  --color-tertiary-container: #ca8100;
+  --color-on-tertiary-fixed-variant: #653e00;
+  --color-on-primary-fixed-variant: #004396;
+  --color-outline: #8b90a1;
+  --color-on-surface: #dae2fd;
+  --color-on-secondary-fixed-variant: #39485a;
+  --color-surface-variant: #2d3449;
+  --color-secondary: #b9c8de;
+  --color-surface-container-low: #131b2e;
+  --color-surface-dim: #0b1326;
+  --color-surface: #0b1326;
+  --color-on-tertiary-container: #3e2400;
+  --color-on-background: #dae2fd;
+  --color-primary-container: #4f8eff;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.glass-card {
+  background: rgba(45, 52, 73, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 10px;
 }
